@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+Time |  s  |   in   | out
+----------------------------
+               10000 | 00 | 0001 |  1
+               20000 | 01 | 0001 |  0
+               30000 | 10 | 0001 |  0
+               40000 | 11 | 0001 |  0
+               50000 | 00 | 1010 |  0
+               60000 | 01 | 1010 |  1
+               70000 | 10 | 1010 |  0
+               80000 | 11 | 1010 |  1
+$finish called at time : 80 ns : File "C:/Users/damar/lab2/lab2.srcs/sim_1/new/mux_tb.v" Line 69
